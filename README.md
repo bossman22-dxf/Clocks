@@ -1,5 +1,8 @@
 # Clocks
 
+#THIS IS NO LONGER MAINTAINED
+
+
 Personal edit of the clock plugin
 
 Changes in this fork:
